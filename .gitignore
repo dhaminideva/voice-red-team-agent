@@ -1,0 +1,48 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Models and binaries (too large for git)
+whisper.cpp/
+piper/
+models/*.onnx
+models/*.onnx.json
+models/*.bin
+
+# Logs and session data
+logs/session_logs/*.json
+logs/session_logs/*.txt
+logs/session_logs/*.csv
+logs/session_logs/*.wav
+
+# Temporary files
+/tmp/
+*.wav
+*.mp3
+*.m4a
+temp_*.py
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
